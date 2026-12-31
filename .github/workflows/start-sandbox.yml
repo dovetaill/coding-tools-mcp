@@ -444,6 +444,7 @@ jobs:
           name: coding-tools-mcp-sandbox-${{ github.run_id }}
           path: artifacts
           if-no-files-found: ignore
+          retention-days: 1
 
       - name: Stop sandbox
         if: always()
